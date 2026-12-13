@@ -12595,5 +12595,30 @@
     "ModSource": "RimWorld",
     "modactive": true,
     "Version": 1
+  },
+  "AIRobot_BaseTrait_1": {
+    "DefName": "AIRobot_BaseTrait",
+    "Name": "Robot",
+    "Degree": 1,
+    "Description": "NAME is an robot. As a robot HE is a bit faster and not really sensible for psychic phenomena.",
+    "Stats": [
+      "+0.1 Move speed",
+      "+0.2 Global work speed",
+      "-1 Psychic sensitivity",
+      "+0.95 Toxic resistance",
+      "-0.9 Mental break threshold"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 264,
+    "RemovePrice": 2203,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "Misc. Robots",
+    "modactive": true,
+    "Version": 1
   }
 }

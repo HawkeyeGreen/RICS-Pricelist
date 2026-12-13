@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-06T14:32:40.5925096Z",
-  "totalActiveMods": 510,
+  "exportedAt": "2026-12-13T16:03:25.3975209Z",
+  "totalActiveMods": 515,
   "mods": [
     {
       "author": "Owlchemist,  valzietine",
@@ -336,7 +336,7 @@
       "author": "Zaljerem",
       "name": "Artifacts Expanded (Continued)",
       "steamId": "3162042049",
-      "version": "1.0.6"
+      "version": "1.0.7"
     },
     {
       "author": "DimonSever000",
@@ -360,6 +360,12 @@
       "author": "AUTOMATIC",
       "name": "Autocleaner",
       "steamId": "3515547338",
+      "version": null
+    },
+    {
+      "author": "SHSH554",
+      "name": "Automaton Turrets",
+      "steamId": "3850838015",
       "version": null
     },
     {
@@ -492,7 +498,7 @@
       "author": "Andreas Pardeike",
       "name": "Camera+",
       "steamId": "867467808",
-      "version": "3.4.9.0"
+      "version": "3.4.10.0"
     },
     {
       "author": "Zaljerem",
@@ -858,7 +864,7 @@
       "author": "Dvdyyz",
       "name": "Fray of the Fog",
       "steamId": "3466051591",
-      "version": "Update 11.4.1"
+      "version": "Update 12.0"
     },
     {
       "author": "Zaljerem",
@@ -1056,7 +1062,7 @@
       "author": "Andreas Pardeike",
       "name": "Harmony",
       "steamId": "2009463077",
-      "version": "3.0.4.0"
+      "version": "3.0.5.0"
     },
     {
       "author": "Hautarche",
@@ -1170,7 +1176,7 @@
       "author": "Sinet",
       "name": "Immortal Legacy",
       "steamId": "3851092893",
-      "version": "0.5.2"
+      "version": "0.6.0"
     },
     {
       "author": "Keshash",
@@ -1330,9 +1336,21 @@
     },
     {
       "author": "Haplo",
+      "name": "Misc. Robots",
+      "steamId": "724602224",
+      "version": "1.7.0"
+    },
+    {
+      "author": "cabmoomoo",
+      "name": "Misc. Robots++",
+      "steamId": "3253308913",
+      "version": null
+    },
+    {
+      "author": "Haplo",
       "name": "Misc. Training (no Task)",
       "steamId": "2779572925",
-      "version": "1.7.3"
+      "version": "1.7.5"
     },
     {
       "author": "misstall",
@@ -1350,7 +1368,7 @@
       "author": "Zaljerem",
       "name": "More Archotech Garbage (Continued)",
       "steamId": "3241944893",
-      "version": "1.3.7"
+      "version": "1.3.8"
     },
     {
       "author": "alite",
@@ -1368,7 +1386,7 @@
       "author": "Mehni",
       "name": "More Faction Interaction (Continued)",
       "steamId": "2379076640",
-      "version": "1.6.8"
+      "version": "1.7.0"
     },
     {
       "author": "Romyashi",
@@ -1425,6 +1443,12 @@
       "version": null
     },
     {
+      "author": "EvilToaster",
+      "name": "Mycohazard 1.7 Fix",
+      "steamId": "3829634423",
+      "version": null
+    },
+    {
       "author": "Veterano",
       "name": "Mythic Ages: Megafauna Bestiary",
       "steamId": "3537788184",
@@ -1452,7 +1476,7 @@
       "author": "Phonicmas,  Grim Cheese, Mewn Goddess",
       "name": "NyanDark 40k - Space Maids",
       "steamId": "3697034827",
-      "version": "1.0.14"
+      "version": "1.0.13"
     },
     {
       "author": "Ludeon Studios",
@@ -1593,9 +1617,9 @@
       "version": null
     },
     {
-      "author": "The White Crayon (Updated for 1.1 by Ogliss)",
-      "name": "Quarry",
-      "steamId": "2007576583",
+      "author": "cuproPanda,  The White Crayon,  Ogliss,  PaiJi",
+      "name": "Quarry (Continued)",
+      "steamId": "3852471754",
       "version": null
     },
     {
@@ -1626,13 +1650,13 @@
       "author": "HoloceneHorror",
       "name": "Realistic Rain",
       "steamId": "3835737267",
-      "version": "1.0.21"
+      "version": "1.0.24"
     },
     {
       "author": "HoloceneHorror",
       "name": "Realistic Water",
       "steamId": "3836456822",
-      "version": "1.7.1"
+      "version": "1.7.6"
     },
     {
       "author": "Helixien,  Oracle of Thessia",
@@ -1667,8 +1691,8 @@
     {
       "author": "Helixien,  Taranchuk,  OskarPotocki,  Luizi,  IcingWithCheeseCake,  Sir Van,  Reann_Shepard",
       "name": "Reinforced Mechanoid 2 (Continued)",
-      "steamId": "3541404610",
-      "version": "1.6.10"
+      "steamId": "3853558632",
+      "version": "1.7.0"
     },
     {
       "author": "Fluffy,  wslnpl",
@@ -1722,7 +1746,7 @@
       "author": "Zaljerem",
       "name": "Rim of Madness - Werewolves (Continued)",
       "steamId": "3599330356",
-      "version": "1.0.5"
+      "version": "1.0.6"
     },
     {
       "author": "Team Rim-Effect",
@@ -1764,13 +1788,13 @@
       "author": "Phonicmas",
       "name": "RimDark 40k - Framework",
       "steamId": "3267464767",
-      "version": "1.2.138"
+      "version": "1.2.145"
     },
     {
       "author": "Phonicmas,  Mewn Goddess,  Grim Cheese, UnfortunateДруг",
       "name": "RimDark 40k - Mankinds Finest",
       "steamId": "3505068525",
-      "version": "1.1.106"
+      "version": "1.1.105"
     },
     {
       "author": "Phonicmas,  Team RimDark",
@@ -1912,7 +1936,7 @@
     },
     {
       "author": "Big Dorbo",
-      "name": "Shambler Deviants",
+      "name": "Shambler Variants",
       "steamId": "3799916963",
       "version": null
     },
@@ -3001,6 +3025,12 @@
       "name": "Wall-Mounted Orbital Trade Beacon",
       "steamId": "3553078564",
       "version": null
+    },
+    {
+      "author": "K!m",
+      "name": "Warcasket Rework",
+      "steamId": "3852011963",
+      "version": "1.3.2"
     },
     {
       "author": "Zylle",
